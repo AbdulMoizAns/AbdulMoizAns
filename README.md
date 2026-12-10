@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<!--           âš¡ CYBERPUNK HUD ANIMATED SVG HEADER                   -->
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--           ⚡ CYBERPUNK HUD ANIMATED SVG HEADER                   -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
 <a href="https://abdulmoizans.netlify.app/" target="_blank">
-  <img src="./assets/header.svg" width="100%" alt="Abdul Moiz Ansari â€” Software & Systems Engineer, Python, TypeScript, Win32 APIs, SaaS Architect" />
+  <img src="./assets/header.svg" width="100%" alt="Abdul Moiz Ansari — Software & Systems Engineer, Python, TypeScript, Win32 APIs, SaaS Architect" />
 </a>
 
 <br/><br/>
@@ -15,9 +15,9 @@
 
 <br/><br/>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<!--           âš¡ FEATURED WORKSTATIONS & SYSTEMS                     -->
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--           ⚡ FEATURED WORKSTATIONS & SYSTEMS                     -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/sec-workstations.svg" width="100%" alt="Featured Windows Desktop Workstations and SaaS Systems" />
 
@@ -26,41 +26,41 @@
 <!-- Grid Row 1: XION VPN & Drox Screen Studio -->
 <p align="center">
   <a href="https://github.com/AbdulMoizAns/XION-VPN" target="_blank">
-    <img src="./assets/card-xion.svg" width="49%" alt="XION VPN â€” Autonomous Windows Desktop VPN Workstation with Sing-Box TUN Routing & Cloudflare DoH" />
+    <img src="./assets/card-xion.svg" width="49%" alt="XION VPN — Autonomous Windows Desktop VPN Workstation with Sing-Box TUN Routing & Cloudflare DoH" />
   </a>
   &nbsp;
   <a href="https://github.com/AbdulMoizAns/drox" target="_blank">
-    <img src="./assets/card-drox.svg" width="49%" alt="Drox Screen Studio â€” GPU-Accelerated Windows Screen Annotation, Whiteboard & FFmpeg Recorder" />
+    <img src="./assets/card-drox.svg" width="49%" alt="Drox Screen Studio — GPU-Accelerated Windows Screen Annotation, Whiteboard & FFmpeg Recorder" />
   </a>
 </p>
 
 <!-- Grid Row 2: EduSaaS Offline ERP & NIZAAM Cloud POS -->
 <p align="center">
   <a href="https://github.com/AbdulMoizAns/EduSaaS-Offline-Showcase" target="_blank">
-    <img src="./assets/card-edusaas-offline.svg" width="49%" alt="EduSaaS Offline â€” Windows Desktop School Management ERP built with FastAPI, Nuitka & SQLite WAL" />
+    <img src="./assets/card-edusaas-offline.svg" width="49%" alt="EduSaaS Offline — Windows Desktop School Management ERP built with FastAPI, Nuitka & SQLite WAL" />
   </a>
   &nbsp;
   <a href="https://github.com/AbdulMoizAns/Nizaam-ERP-Showcase" target="_blank">
-    <img src="./assets/card-nizaam.svg" width="49%" alt="NIZAAM ERP & POS â€” Cloud Point of Sale & Retail ERP built with Next.js 15 & Turso" />
+    <img src="./assets/card-nizaam.svg" width="49%" alt="NIZAAM ERP & POS — Cloud Point of Sale & Retail ERP built with Next.js 15 & Turso" />
   </a>
 </p>
 
 <!-- Grid Row 3: EduSaaS Enterprise Cloud & AI Typing Assistant -->
 <p align="center">
   <a href="https://github.com/AbdulMoizAns/EduSaaS-Platform-Showcase" target="_blank">
-    <img src="./assets/card-edusaas-cloud.svg" width="49%" alt="EduSaaS Platform â€” Multi-Tenant Cloud School Management SaaS Architecture" />
+    <img src="./assets/card-edusaas-cloud.svg" width="49%" alt="EduSaaS Platform — Multi-Tenant Cloud School Management SaaS Architecture" />
   </a>
   &nbsp;
   <a href="https://github.com/AbdulMoizAns/typing-assistant" target="_blank">
-    <img src="./assets/card-typing.svg" width="49%" alt="ALPHA AI Typing Assistant â€” Offline System-Wide Next-Word Predictor for Windows" />
+    <img src="./assets/card-typing.svg" width="49%" alt="ALPHA AI Typing Assistant — Offline System-Wide Next-Word Predictor for Windows" />
   </a>
 </p>
 
 <br/>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<!--           âš¡ CORE TECHNOLOGY MATRIX                              -->
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--           ⚡ CORE TECHNOLOGY MATRIX                              -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/sec-tech.svg" width="100%" alt="Core Technology Matrix" />
 
@@ -70,9 +70,9 @@
 
 <br/><br/>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<!--           âš¡ TELEMETRY & REPOSITORY ACTIVITY                     -->
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--           ⚡ TELEMETRY & REPOSITORY ACTIVITY                     -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/sec-activity.svg" width="100%" alt="GitHub Telemetry and Repository Activity" />
 
@@ -94,19 +94,24 @@
 
 ---
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<!--    ðŸ” CRAWLABLE SEO DIRECTORY (INDEXED BY GOOGLE & GITHUB SEARCH) -->
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--    🔍 CRAWLABLE SEO DIRECTORY (INDEXED BY GOOGLE & GITHUB SEARCH) -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
-# Abdul Moiz Ansari â€” Software & Systems Engineer
+<details>
+<summary><b>📂 Complete Project Index & Core Engineering Stack (Expand)</b></summary>
+
+<br/>
+
+# Abdul Moiz Ansari — Software & Systems Engineer
 
 **Systems Architect, Desktop Software Developer & Full-Stack SaaS Engineer** specializing in **high-performance Windows system utilities, Win32 API tooling, network privacy workstations, offline-first ERPs, and modern TypeScript/React web platforms.**
 
-ðŸŒ **Portfolio:** [abdulmoizans.netlify.app](https://abdulmoizans.netlify.app/) Â· ðŸ’¼ **LinkedIn:** [abdul-moiz-ansari](https://www.linkedin.com/in/abdul-moiz-ansari-91a132234) Â· ðŸ“§ **Email:** `support@edusaas.site`
+🌐 **Portfolio:** [abdulmoizans.netlify.app](https://abdulmoizans.netlify.app/) · 💼 **LinkedIn:** [abdul-moiz-ansari](https://www.linkedin.com/in/abdul-moiz-ansari-91a132234) · 📧 **Email:** `support@edusaas.site`
 
 ---
 
-## ðŸ› ï¸ Open-Source Windows Utilities & Desktop Software
+## 🛠️ Open-Source Windows Utilities & Desktop Software
 
 | Project | Description | Core Stack | Releases |
 | :--- | :--- | :--- | :--- |
@@ -118,7 +123,7 @@
 
 ---
 
-## ðŸ¢ Commercial SaaS, ERP & Architectural Showcases
+## 🏢 Commercial SaaS, ERP & Architectural Showcases
 
 | Ecosystem Project | Domain & Architecture Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -129,7 +134,7 @@
 
 ---
 
-## ðŸŒ Web Applications, Security & AI Tools
+## 🌐 Web Applications, Security & AI Tools
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
@@ -140,19 +145,21 @@
 
 ---
 
-## âš™ï¸ Core Engineering Stack
+## ⚙️ Core Engineering Stack
 
-- **Systems & Desktop:** `Python 3.10â€“3.12` Â· `Win32 APIs` Â· `PyQt6` Â· `CustomTkinter` Â· `Nuitka` Â· `FFmpeg` Â· `Sing-Box` Â· `Wintun` Â· `pnputil`
-- **Web & Full-Stack:** `TypeScript` Â· `React 18/19` Â· `Next.js 15` Â· `Node.js` Â· `FastAPI` Â· `Hono` Â· `Tailwind CSS` Â· `Vite` Â· `Konva`
-- **Data, Security & Infra:** `SQLite (WAL)` Â· `Turso (libSQL)` Â· `Web Crypto API` Â· `RSA Licensing` Â· `DNS-over-HTTPS (DoH)` Â· `Gemini API`
+- **Systems & Desktop:** `Python 3.10–3.12` · `Win32 APIs` · `PyQt6` · `CustomTkinter` · `Nuitka` · `FFmpeg` · `Sing-Box` · `Wintun` · `pnputil`
+- **Web & Full-Stack:** `TypeScript` · `React 18/19` · `Next.js 15` · `Node.js` · `FastAPI` · `Hono` · `Tailwind CSS` · `Vite` · `Konva`
+- **Data, Security & Infra:** `SQLite (WAL)` · `Turso (libSQL)` · `Web Crypto API` · `RSA Licensing` · `DNS-over-HTTPS (DoH)` · `Gemini API`
+
+</details>
 
 ---
 
 <div align="center">
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<!--           âš¡ DIRECT COLLABORATION CHANNELS                       -->
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--           ⚡ DIRECT COLLABORATION CHANNELS                       -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/sec-contact.svg" width="100%" alt="Direct Collaboration Channels" />
 
@@ -174,6 +181,6 @@
 
 <br/>
 
-<sub>Â© 2024â€“2026 Abdul Moiz Ansari â€” Software & Systems Engineer. Engineered with precision.</sub>
+<sub>© 2024–2026 Abdul Moiz Ansari — Software & Systems Engineer. Engineered with precision.</sub>
 
 </div>
