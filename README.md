@@ -138,6 +138,7 @@
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| [**Adox Ad Blocker**](https://github.com/AbdulMoizAns/adox) | Lightweight, privacy-friendly Manifest V3 Chrome & Edge ad/tracker blocker using declarativeNetRequest with zero telemetry or build step. | `JavaScript` `Manifest V3` `DNR` `Privacy` | [Repo](https://github.com/AbdulMoizAns/adox) |
 | [**Password Master Terminal**](https://github.com/AbdulMoizAns/password-master-tool) | Client-side cybersecurity suite with Shannon entropy analyzer, CSPRNG password generator, HIBP k-anonymity breach checker & 100-article security blog. | `React` `JavaScript` `Web Crypto API` `Tailwind` | [Releases](https://github.com/AbdulMoizAns/password-master-tool/releases) |
 | [**StampSnap Pro**](https://github.com/AbdulMoizAns/StampSnap-Pro-GPS-Photo-Stamper) | Precision browser-based GPS photo stamper overlaying coordinates, mini-maps, EXIF metadata, timestamps & custom logos via Konva Canvas. | `React` `TypeScript` `Konva` `Canvas API` | [Repo](https://github.com/AbdulMoizAns/StampSnap-Pro-GPS-Photo-Stamper) |
 | [**SkyCast Weather**](https://github.com/AbdulMoizAns/SkyCast-Weather) | Glassmorphism weather & AQI dashboard powered by React 19, TypeScript, Tailwind CSS v4, geolocation & Open-Meteo APIs. | `React 19` `TypeScript` `Tailwind` `Open-Meteo` | [Repo](https://github.com/AbdulMoizAns/SkyCast-Weather) |
